@@ -1,0 +1,14 @@
+--hidden
+1000
+100
+50
+25
+12
+6
+--lrate
+0.001
+--predict_dim
+3
+--label=MT_DNN
+--activation_out=linear
+--activation_hidden=gelu

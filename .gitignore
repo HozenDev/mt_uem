@@ -1,0 +1,16 @@
+/*
+
+!/.gitignore
+!/readme.org
+
+!/batch
+
+!/code
+
+!/configs
+
+!/models
+/models/*
+
+!/results
+/results/*

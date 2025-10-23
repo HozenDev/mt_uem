@@ -1,0 +1,7 @@
+--dataset=/home/cs504305/datasets/wl/wl_cea_short.swf
+--patience=50
+--min_delta=0.001
+--project=MT_WL_DNN_RAW
+--epochs=400
+--exp_type=dropout
+--early_stopping
